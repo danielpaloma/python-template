@@ -1,0 +1,8 @@
+
+[tool.uv]
+native-tls = true
+
+[dependency-groups]
+dev = [
+    "cookiecutter"
+]
